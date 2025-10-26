@@ -18,6 +18,6 @@ Python (pandas, matplotlib) | SQL | Excel | Power BI | Google Looker Studio | Gi
 
 
 
-![Header](header.png)
+![Header](ChatGPT Image Oct 26, 2025, 10_20_48 PM.png)
 
 Initial README update
