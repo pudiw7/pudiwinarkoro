@@ -15,9 +15,3 @@ Python (pandas, matplotlib) | SQL | Excel | Power BI | Google Looker Studio | Gi
 ## 📫 Reach Me
 [LinkedIn](https://linkedin.com/in/pudi-anang-63703a1b9)  
 [Email](mailto:pudi.winarkoro@gmail.com)
-
-
-
-![Header](ChatGPT Image Oct 26, 2025, 10_20_48 PM.png)
-
-Initial README update
